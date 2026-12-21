@@ -2,6 +2,9 @@
 
 A PostgreSQL database and two Streamlit dashboards for tracking primary school pupils' academic performance, attendance and wellbeing, so that teachers and parents can spot children who may need extra support early.
 
+<p align="center"><img src="Graphs/predicted_vs_actual_scores.png" alt="Predicted vs actual exam scores" width="600"></p>
+<p align="center"><em>Predicted vs actual exam scores. Pupils far below the line scored much lower than expected, and the dashboard flags them for support.</em></p>
+
 ## Why this project matters
 
 Teachers are often too stretched to notice the less obvious signs that a child is struggling, whether that is emotional distress, problems at home or an undiagnosed learning difficulty. In most schools the information that could reveal those signs (attendance, test scores, support needs) is scattered across separate spreadsheets, which delays support. This project brings it together in one database focused on 7–9-year-olds, with dashboards that flag at-risk and underperforming pupils for teachers and give parents a simple view of their child's progress, so problems can be picked up earlier.
