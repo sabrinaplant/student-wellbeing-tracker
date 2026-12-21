@@ -1,0 +1,1001 @@
+student_id,gender,race_ethnicity,parental_education,lunch,test_preparation
+S001,female,group B,bachelor's degree,standard,none
+S002,female,group C,some college,standard,completed
+S003,female,group B,master's degree,standard,none
+S004,male,group A,associate's degree,free/reduced,none
+S005,male,group C,some college,standard,none
+S006,female,group B,associate's degree,standard,none
+S007,female,group B,some college,standard,completed
+S008,male,group B,some college,free/reduced,none
+S009,male,group D,high school,free/reduced,completed
+S010,female,group B,high school,free/reduced,none
+S011,male,group C,associate's degree,standard,none
+S012,male,group D,associate's degree,standard,none
+S013,female,group B,high school,standard,none
+S014,male,group A,some college,standard,completed
+S015,female,group A,master's degree,standard,none
+S016,female,group C,some high school,standard,none
+S017,male,group C,high school,standard,none
+S018,female,group B,some high school,free/reduced,none
+S019,male,group C,master's degree,free/reduced,completed
+S020,female,group C,associate's degree,free/reduced,none
+S021,male,group D,high school,standard,none
+S022,female,group B,some college,free/reduced,completed
+S023,male,group D,some college,standard,none
+S024,female,group C,some high school,standard,none
+S025,male,group D,bachelor's degree,free/reduced,completed
+S026,male,group A,master's degree,free/reduced,none
+S027,male,group B,some college,standard,none
+S028,female,group C,bachelor's degree,standard,none
+S029,male,group C,high school,standard,none
+S030,female,group D,master's degree,standard,none
+S031,female,group D,some college,standard,none
+S032,female,group B,some college,standard,none
+S033,female,group E,master's degree,free/reduced,none
+S034,male,group D,some college,standard,none
+S035,male,group E,some college,standard,none
+S036,male,group E,associate's degree,standard,completed
+S037,female,group D,associate's degree,standard,none
+S038,female,group D,some high school,free/reduced,none
+S039,female,group D,associate's degree,free/reduced,completed
+S040,male,group B,associate's degree,free/reduced,none
+S041,male,group C,associate's degree,free/reduced,none
+S042,female,group C,associate's degree,standard,none
+S043,female,group B,associate's degree,standard,none
+S044,male,group B,some college,free/reduced,completed
+S045,female,group E,associate's degree,free/reduced,none
+S046,male,group B,associate's degree,standard,none
+S047,female,group A,associate's degree,standard,completed
+S048,female,group C,high school,standard,none
+S049,female,group D,associate's degree,free/reduced,completed
+S050,male,group C,high school,standard,completed
+S051,male,group E,some college,standard,none
+S052,male,group E,associate's degree,free/reduced,completed
+S053,male,group C,some college,standard,none
+S054,male,group D,high school,standard,none
+S055,female,group C,some high school,free/reduced,completed
+S056,female,group C,high school,free/reduced,none
+S057,female,group E,associate's degree,standard,completed
+S058,male,group D,associate's degree,standard,none
+S059,male,group D,some college,standard,completed
+S060,female,group C,some high school,free/reduced,none
+S061,male,group E,bachelor's degree,free/reduced,completed
+S062,male,group A,some high school,free/reduced,none
+S063,male,group A,associate's degree,free/reduced,none
+S064,female,group C,associate's degree,standard,none
+S065,female,group D,some high school,standard,none
+S066,male,group B,some high school,standard,none
+S067,male,group D,some high school,free/reduced,none
+S068,female,group C,some college,standard,none
+S069,male,group B,associate's degree,free/reduced,none
+S070,female,group C,associate's degree,standard,none
+S071,female,group D,some college,free/reduced,completed
+S072,male,group D,some college,standard,completed
+S073,female,group A,associate's degree,free/reduced,none
+S074,male,group C,some high school,free/reduced,none
+S075,male,group C,some high school,standard,none
+S076,male,group B,associate's degree,free/reduced,none
+S077,male,group E,some high school,standard,none
+S078,male,group A,bachelor's degree,standard,completed
+S079,female,group D,some high school,standard,completed
+S080,female,group E,master's degree,standard,none
+S081,female,group B,associate's degree,standard,none
+S082,male,group B,high school,free/reduced,none
+S083,male,group A,some college,free/reduced,completed
+S084,male,group E,associate's degree,standard,none
+S085,male,group D,high school,free/reduced,none
+S086,female,group C,some college,standard,none
+S087,female,group C,some college,free/reduced,none
+S088,female,group D,associate's degree,standard,none
+S089,female,group A,some college,standard,none
+S090,female,group D,some high school,standard,none
+S091,female,group C,bachelor's degree,standard,none
+S092,male,group C,high school,free/reduced,none
+S093,male,group C,high school,standard,none
+S094,male,group C,associate's degree,free/reduced,completed
+S095,female,group B,some college,standard,none
+S096,male,group C,associate's degree,free/reduced,completed
+S097,male,group B,some high school,standard,completed
+S098,female,group E,some college,standard,completed
+S099,female,group D,some college,free/reduced,none
+S100,female,group D,bachelor's degree,standard,none
+S101,male,group B,some college,standard,none
+S102,male,group D,bachelor's degree,standard,completed
+S103,female,group D,associate's degree,standard,none
+S104,male,group B,high school,standard,completed
+S105,male,group C,some college,standard,completed
+S106,female,group C,some college,standard,none
+S107,female,group D,master's degree,standard,none
+S108,male,group E,associate's degree,standard,completed
+S109,female,group B,associate's degree,free/reduced,none
+S110,female,group B,some high school,standard,none
+S111,female,group D,associate's degree,free/reduced,completed
+S112,male,group C,high school,standard,none
+S113,male,group A,associate's degree,standard,none
+S114,female,group D,some college,standard,none
+S115,female,group E,bachelor's degree,standard,completed
+S116,male,group C,high school,standard,none
+S117,female,group B,bachelor's degree,free/reduced,none
+S118,female,group D,bachelor's degree,standard,none
+S119,female,group D,some high school,standard,none
+S120,female,group C,some college,standard,none
+S121,female,group C,bachelor's degree,standard,completed
+S122,male,group B,associate's degree,standard,completed
+S123,female,group C,some college,standard,completed
+S124,male,group D,high school,free/reduced,none
+S125,male,group E,some college,standard,none
+S126,female,group B,high school,standard,none
+S127,male,group B,some high school,standard,none
+S128,male,group D,some college,standard,completed
+S129,male,group D,master's degree,standard,none
+S130,female,group A,bachelor's degree,standard,none
+S131,male,group D,master's degree,standard,none
+S132,male,group C,some high school,free/reduced,completed
+S133,male,group E,some college,free/reduced,completed
+S134,female,group C,some college,standard,completed
+S135,male,group D,bachelor's degree,free/reduced,completed
+S136,male,group C,bachelor's degree,standard,none
+S137,male,group B,some high school,standard,completed
+S138,male,group E,high school,standard,none
+S139,female,group C,associate's degree,standard,none
+S140,male,group D,some college,standard,completed
+S141,female,group D,some high school,standard,none
+S142,female,group C,some college,free/reduced,none
+S143,female,group E,some college,free/reduced,completed
+S144,male,group A,high school,standard,none
+S145,male,group D,some college,standard,none
+S146,female,group C,some college,free/reduced,none
+S147,male,group B,some high school,standard,none
+S148,male,group C,associate's degree,free/reduced,none
+S149,female,group D,bachelor's degree,standard,completed
+S150,male,group E,associate's degree,free/reduced,completed
+S151,male,group A,some high school,standard,completed
+S152,male,group A,bachelor's degree,standard,none
+S153,female,group B,associate's degree,standard,completed
+S154,male,group D,bachelor's degree,standard,none
+S155,male,group D,some high school,standard,none
+S156,female,group C,some college,standard,completed
+S157,female,group E,high school,free/reduced,completed
+S158,male,group B,some college,free/reduced,none
+S159,female,group B,associate's degree,standard,completed
+S160,male,group D,associate's degree,free/reduced,none
+S161,male,group B,associate's degree,free/reduced,completed
+S162,female,group E,some college,free/reduced,completed
+S163,male,group B,master's degree,free/reduced,none
+S164,male,group C,high school,standard,none
+S165,female,group E,master's degree,standard,none
+S166,female,group C,bachelor's degree,standard,completed
+S167,male,group C,high school,free/reduced,completed
+S168,female,group B,master's degree,free/reduced,completed
+S169,female,group B,high school,standard,completed
+S170,female,group C,some college,free/reduced,completed
+S171,male,group A,high school,standard,completed
+S172,male,group E,some high school,standard,none
+S173,female,group D,some college,standard,none
+S174,female,group C,associate's degree,standard,none
+S175,female,group C,bachelor's degree,free/reduced,completed
+S176,female,group C,master's degree,standard,completed
+S177,female,group B,high school,free/reduced,completed
+S178,female,group C,associate's degree,standard,completed
+S179,female,group B,master's degree,free/reduced,completed
+S180,female,group D,some high school,standard,completed
+S181,male,group C,master's degree,free/reduced,completed
+S182,female,group C,some college,free/reduced,none
+S183,female,group E,high school,standard,none
+S184,female,group D,associate's degree,standard,none
+S185,male,group C,some high school,free/reduced,completed
+S186,male,group C,associate's degree,free/reduced,completed
+S187,male,group E,high school,standard,none
+S188,male,group D,some high school,standard,completed
+S189,male,group B,some high school,free/reduced,none
+S190,female,group C,bachelor's degree,standard,none
+S191,female,group E,associate's degree,standard,none
+S192,male,group D,some college,standard,completed
+S193,female,group B,some high school,standard,none
+S194,male,group D,some college,standard,completed
+S195,female,group C,master's degree,standard,completed
+S196,male,group D,associate's degree,standard,none
+S197,male,group C,some high school,free/reduced,completed
+S198,male,group E,high school,free/reduced,none
+S199,female,group B,some college,free/reduced,none
+S200,female,group B,bachelor's degree,free/reduced,none
+S201,female,group C,associate's degree,standard,completed
+S202,female,group D,some college,free/reduced,none
+S203,male,group C,associate's degree,standard,none
+S204,female,group B,associate's degree,standard,none
+S205,male,group C,some college,standard,none
+S206,male,group D,some high school,standard,completed
+S207,male,group E,bachelor's degree,standard,none
+S208,male,group E,high school,standard,completed
+S209,female,group B,some college,free/reduced,none
+S210,female,group B,some college,free/reduced,none
+S211,male,group D,some high school,free/reduced,completed
+S212,male,group C,some college,free/reduced,none
+S213,female,group C,high school,free/reduced,none
+S214,male,group C,associate's degree,free/reduced,completed
+S215,male,group E,high school,standard,completed
+S216,male,group B,some high school,standard,completed
+S217,female,group E,associate's degree,free/reduced,completed
+S218,female,group C,high school,free/reduced,none
+S219,male,group B,high school,free/reduced,none
+S220,male,group B,some high school,standard,completed
+S221,female,group D,high school,standard,completed
+S222,male,group B,associate's degree,standard,none
+S223,female,group C,some high school,free/reduced,none
+S224,male,group D,some high school,standard,none
+S225,female,group B,associate's degree,standard,completed
+S226,female,group E,master's degree,free/reduced,none
+S227,female,group C,some college,standard,none
+S228,male,group D,high school,standard,none
+S229,male,group A,some high school,free/reduced,none
+S230,female,group C,some college,standard,completed
+S231,male,group D,some college,standard,none
+S232,male,group C,associate's degree,standard,none
+S233,female,group B,bachelor's degree,standard,none
+S234,male,group E,some high school,standard,none
+S235,male,group C,bachelor's degree,standard,completed
+S236,male,group D,associate's degree,standard,none
+S237,male,group D,bachelor's degree,free/reduced,none
+S238,female,group D,some high school,standard,completed
+S239,male,group B,some college,standard,none
+S240,male,group C,associate's degree,standard,none
+S241,male,group D,high school,free/reduced,completed
+S242,female,group E,bachelor's degree,standard,none
+S243,female,group D,high school,standard,none
+S244,male,group E,some college,standard,none
+S245,male,group D,some high school,standard,none
+S246,male,group C,associate's degree,standard,none
+S247,male,group E,associate's degree,standard,none
+S248,female,group B,high school,standard,completed
+S249,female,group B,high school,standard,none
+S250,male,group C,high school,standard,none
+S251,male,group A,some high school,standard,completed
+S252,female,group D,some college,free/reduced,none
+S253,female,group B,some high school,standard,completed
+S254,male,group D,master's degree,standard,none
+S255,male,group D,high school,standard,none
+S256,female,group E,some college,standard,none
+S257,female,group C,associate's degree,free/reduced,none
+S258,male,group C,associate's degree,standard,completed
+S259,female,group B,some college,standard,none
+S260,female,group C,master's degree,free/reduced,completed
+S261,female,group C,some high school,free/reduced,completed
+S262,male,group C,some college,standard,completed
+S263,female,group C,some high school,free/reduced,none
+S264,female,group E,high school,standard,none
+S265,male,group D,high school,standard,none
+S266,male,group D,some high school,free/reduced,none
+S267,female,group C,bachelor's degree,standard,none
+S268,female,group D,high school,standard,none
+S269,female,group D,associate's degree,standard,completed
+S270,female,group E,some college,free/reduced,none
+S271,male,group C,bachelor's degree,standard,none
+S272,male,group C,some college,standard,none
+S273,female,group D,associate's degree,free/reduced,none
+S274,female,group D,some college,standard,none
+S275,male,group B,some college,standard,completed
+S276,male,group C,bachelor's degree,standard,none
+S277,female,group C,some high school,standard,completed
+S278,female,group E,high school,standard,completed
+S279,female,group C,some high school,free/reduced,none
+S280,male,group B,bachelor's degree,free/reduced,none
+S281,male,group D,high school,standard,none
+S282,male,group D,high school,standard,none
+S283,female,group D,bachelor's degree,free/reduced,none
+S284,female,group D,some college,free/reduced,completed
+S285,female,group B,some high school,standard,none
+S286,male,group B,associate's degree,standard,completed
+S287,male,group E,associate's degree,standard,completed
+S288,female,group B,some high school,standard,none
+S289,male,group B,bachelor's degree,free/reduced,none
+S290,male,group E,some high school,standard,completed
+S291,male,group C,associate's degree,standard,none
+S292,male,group D,some high school,standard,none
+S293,male,group C,some high school,standard,completed
+S294,female,group E,bachelor's degree,standard,none
+S295,male,group D,high school,free/reduced,completed
+S296,male,group B,associate's degree,free/reduced,none
+S297,male,group A,some high school,standard,completed
+S298,male,group E,associate's degree,standard,completed
+S299,male,group C,high school,free/reduced,completed
+S300,male,group D,associate's degree,free/reduced,none
+S301,male,group A,some college,free/reduced,completed
+S302,male,group D,some high school,free/reduced,none
+S303,female,group C,associate's degree,standard,completed
+S304,male,group B,associate's degree,standard,none
+S305,female,group C,associate's degree,standard,completed
+S306,male,group A,some college,standard,none
+S307,male,group E,some college,standard,completed
+S308,male,group C,some high school,standard,none
+S309,female,group B,associate's degree,free/reduced,none
+S310,female,group D,high school,free/reduced,none
+S311,female,group B,associate's degree,standard,none
+S312,male,group B,bachelor's degree,standard,none
+S313,male,group D,bachelor's degree,standard,completed
+S314,female,group C,associate's degree,free/reduced,completed
+S315,female,group C,bachelor's degree,standard,completed
+S316,male,group C,high school,standard,none
+S317,female,group D,master's degree,standard,completed
+S318,male,group C,associate's degree,standard,none
+S319,male,group B,bachelor's degree,standard,none
+S320,female,group D,associate's degree,free/reduced,none
+S321,female,group C,high school,free/reduced,completed
+S322,female,group E,high school,standard,none
+S323,female,group C,some college,standard,none
+S324,female,group C,some high school,free/reduced,none
+S325,female,group C,high school,free/reduced,none
+S326,female,group C,some college,standard,none
+S327,male,group C,some college,standard,none
+S328,male,group A,some college,free/reduced,none
+S329,male,group C,associate's degree,standard,completed
+S330,female,group B,some high school,standard,none
+S331,male,group C,high school,standard,none
+S332,male,group C,associate's degree,standard,none
+S333,male,group E,associate's degree,standard,completed
+S334,male,group B,associate's degree,standard,none
+S335,female,group C,bachelor's degree,standard,none
+S336,female,group B,some college,free/reduced,none
+S337,male,group D,some high school,standard,completed
+S338,male,group C,associate's degree,standard,none
+S339,female,group B,some high school,free/reduced,none
+S340,female,group D,some high school,free/reduced,completed
+S341,male,group C,high school,free/reduced,none
+S342,female,group C,high school,standard,none
+S343,female,group B,high school,standard,completed
+S344,male,group D,associate's degree,standard,completed
+S345,male,group D,some college,standard,none
+S346,female,group C,high school,standard,none
+S347,male,group B,some college,standard,none
+S348,female,group C,bachelor's degree,standard,completed
+S349,male,group D,high school,free/reduced,none
+S350,male,group E,associate's degree,standard,none
+S351,female,group B,bachelor's degree,standard,none
+S352,male,group E,some college,standard,none
+S353,female,group C,some college,standard,completed
+S354,female,group C,associate's degree,standard,none
+S355,female,group C,some college,standard,none
+S356,female,group B,bachelor's degree,standard,none
+S357,male,group A,associate's degree,standard,none
+S358,female,group C,some college,free/reduced,completed
+S359,male,group D,some college,free/reduced,none
+S360,female,group D,some college,standard,none
+S361,female,group B,high school,standard,none
+S362,male,group B,some high school,standard,completed
+S363,female,group C,some college,standard,none
+S364,female,group D,some high school,free/reduced,none
+S365,male,group C,some college,standard,none
+S366,male,group A,bachelor's degree,free/reduced,completed
+S367,male,group C,high school,standard,completed
+S368,male,group C,bachelor's degree,free/reduced,none
+S369,female,group A,some high school,free/reduced,none
+S370,female,group D,some high school,standard,none
+S371,male,group E,some college,standard,none
+S372,female,group C,some college,free/reduced,completed
+S373,male,group D,some high school,standard,none
+S374,female,group D,some college,standard,completed
+S375,female,group D,bachelor's degree,standard,none
+S376,male,group E,associate's degree,free/reduced,none
+S377,female,group D,some high school,standard,none
+S378,female,group D,master's degree,free/reduced,completed
+S379,female,group A,some high school,standard,none
+S380,male,group A,bachelor's degree,standard,none
+S381,female,group B,associate's degree,standard,none
+S382,male,group C,associate's degree,standard,completed
+S383,male,group C,master's degree,free/reduced,none
+S384,female,group E,some high school,free/reduced,none
+S385,female,group A,some high school,free/reduced,none
+S386,female,group E,some college,standard,none
+S387,female,group E,bachelor's degree,standard,none
+S388,female,group C,associate's degree,free/reduced,none
+S389,female,group D,high school,standard,none
+S390,male,group D,master's degree,standard,none
+S391,male,group E,some high school,free/reduced,completed
+S392,female,group D,some college,standard,none
+S393,male,group E,some college,standard,none
+S394,male,group C,associate's degree,standard,completed
+S395,female,group C,some high school,standard,completed
+S396,male,group A,high school,free/reduced,none
+S397,female,group B,high school,free/reduced,none
+S398,female,group C,associate's degree,standard,none
+S399,male,group B,some high school,standard,none
+S400,male,group D,some high school,standard,none
+S401,female,group C,some high school,standard,completed
+S402,male,group A,some college,standard,none
+S403,female,group A,some college,free/reduced,none
+S404,female,group D,high school,standard,completed
+S405,female,group C,high school,standard,none
+S406,female,group C,some high school,standard,none
+S407,male,group B,associate's degree,standard,completed
+S408,female,group B,associate's degree,standard,none
+S409,female,group D,high school,free/reduced,completed
+S410,male,group D,associate's degree,standard,completed
+S411,female,group D,master's degree,standard,completed
+S412,male,group E,some college,standard,completed
+S413,male,group D,associate's degree,standard,none
+S414,male,group B,some high school,standard,completed
+S415,female,group C,bachelor's degree,free/reduced,completed
+S416,male,group E,high school,standard,none
+S417,male,group C,bachelor's degree,standard,completed
+S418,male,group C,associate's degree,standard,none
+S419,male,group D,some college,standard,none
+S420,male,group E,high school,free/reduced,completed
+S421,female,group C,associate's degree,free/reduced,completed
+S422,female,group D,high school,standard,completed
+S423,female,group D,master's degree,free/reduced,completed
+S424,female,group A,some high school,standard,completed
+S425,male,group B,some college,free/reduced,none
+S426,female,group C,some college,free/reduced,none
+S427,male,group C,bachelor's degree,standard,none
+S428,male,group C,some high school,free/reduced,none
+S429,male,group A,some high school,free/reduced,none
+S430,male,group C,some high school,free/reduced,none
+S431,male,group C,associate's degree,free/reduced,none
+S432,female,group C,high school,standard,none
+S433,male,group C,high school,standard,none
+S434,female,group A,some high school,free/reduced,none
+S435,male,group C,some high school,standard,none
+S436,male,group C,some college,free/reduced,completed
+S437,male,group D,associate's degree,standard,none
+S438,male,group D,associate's degree,free/reduced,none
+S439,male,group C,high school,standard,none
+S440,male,group D,some high school,standard,completed
+S441,female,group C,some college,standard,completed
+S442,female,group D,high school,standard,none
+S443,female,group A,some high school,free/reduced,none
+S444,female,group B,associate's degree,standard,none
+S445,male,group A,some high school,free/reduced,none
+S446,female,group C,some high school,standard,completed
+S447,male,group D,some college,free/reduced,none
+S448,male,group C,high school,standard,completed
+S449,male,group B,high school,standard,none
+S450,male,group B,associate's degree,standard,none
+S451,female,group C,some college,free/reduced,completed
+S452,female,group E,some college,standard,none
+S453,female,group C,associate's degree,free/reduced,none
+S454,male,group C,some college,free/reduced,none
+S455,female,group C,associate's degree,free/reduced,none
+S456,male,group C,bachelor's degree,free/reduced,none
+S457,female,group D,bachelor's degree,standard,none
+S458,male,group D,associate's degree,free/reduced,none
+S459,female,group E,bachelor's degree,standard,none
+S460,male,group B,high school,standard,completed
+S461,male,group C,bachelor's degree,free/reduced,none
+S462,male,group B,some college,free/reduced,none
+S463,female,group E,some college,standard,none
+S464,female,group C,some college,free/reduced,none
+S465,male,group A,bachelor's degree,standard,completed
+S466,female,group C,some college,standard,none
+S467,female,group D,associate's degree,free/reduced,none
+S468,male,group A,high school,free/reduced,completed
+S469,female,group A,high school,free/reduced,completed
+S470,male,group C,some college,standard,none
+S471,female,group C,associate's degree,standard,completed
+S472,female,group C,high school,standard,none
+S473,female,group C,associate's degree,standard,completed
+S474,female,group D,some high school,standard,none
+S475,female,group B,associate's degree,standard,completed
+S476,female,group D,bachelor's degree,standard,completed
+S477,male,group E,bachelor's degree,standard,completed
+S478,male,group D,associate's degree,standard,none
+S479,female,group D,master's degree,standard,none
+S480,male,group E,associate's degree,standard,none
+S481,male,group B,high school,standard,completed
+S482,female,group D,associate's degree,free/reduced,none
+S483,male,group C,some college,free/reduced,none
+S484,male,group A,high school,standard,none
+S485,female,group B,associate's degree,standard,none
+S486,male,group C,high school,standard,none
+S487,male,group D,some college,free/reduced,none
+S488,female,group C,associate's degree,free/reduced,none
+S489,male,group B,some high school,standard,completed
+S490,male,group A,associate's degree,free/reduced,completed
+S491,female,group A,associate's degree,free/reduced,none
+S492,female,group C,associate's degree,standard,none
+S493,female,group C,some college,standard,none
+S494,female,group C,bachelor's degree,standard,none
+S495,female,group B,high school,standard,none
+S496,male,group D,high school,standard,completed
+S497,female,group C,some college,standard,none
+S498,female,group D,some college,free/reduced,completed
+S499,female,group B,some high school,standard,none
+S500,male,group E,some college,standard,none
+S501,female,group D,master's degree,standard,none
+S502,female,group B,associate's degree,standard,completed
+S503,male,group C,some college,free/reduced,none
+S504,female,group E,associate's degree,standard,completed
+S505,female,group D,master's degree,free/reduced,none
+S506,female,group B,some high school,standard,none
+S507,male,group A,high school,standard,none
+S508,male,group B,bachelor's degree,free/reduced,none
+S509,male,group C,master's degree,standard,none
+S510,female,group C,bachelor's degree,standard,none
+S511,male,group D,some college,standard,none
+S512,male,group A,some high school,standard,none
+S513,male,group D,some high school,free/reduced,none
+S514,female,group B,some high school,standard,completed
+S515,female,group B,master's degree,free/reduced,completed
+S516,female,group C,some high school,standard,completed
+S517,female,group D,some college,standard,none
+S518,female,group E,some college,standard,completed
+S519,female,group D,some high school,standard,completed
+S520,female,group B,high school,free/reduced,completed
+S521,male,group D,some college,standard,none
+S522,female,group C,associate's degree,standard,none
+S523,male,group D,bachelor's degree,standard,none
+S524,male,group C,master's degree,free/reduced,none
+S525,male,group C,high school,standard,completed
+S526,male,group E,some college,standard,none
+S527,male,group C,some high school,free/reduced,completed
+S528,female,group C,high school,free/reduced,none
+S529,female,group D,bachelor's degree,free/reduced,none
+S530,female,group C,associate's degree,standard,none
+S531,female,group C,associate's degree,standard,completed
+S532,female,group C,some high school,standard,none
+S533,male,group E,associate's degree,standard,completed
+S534,female,group E,associate's degree,standard,completed
+S535,male,group B,high school,standard,completed
+S536,female,group C,bachelor's degree,free/reduced,completed
+S537,male,group C,associate's degree,standard,completed
+S538,female,group D,high school,standard,none
+S539,male,group E,bachelor's degree,standard,completed
+S540,male,group A,associate's degree,standard,completed
+S541,male,group C,high school,standard,completed
+S542,male,group D,associate's degree,free/reduced,completed
+S543,female,group C,associate's degree,standard,none
+S544,female,group D,associate's degree,standard,none
+S545,female,group D,master's degree,standard,none
+S546,male,group E,some high school,free/reduced,completed
+S547,female,group A,some high school,standard,completed
+S548,male,group C,high school,standard,completed
+S549,female,group C,high school,free/reduced,none
+S550,male,group C,master's degree,standard,none
+S551,male,group C,some high school,free/reduced,none
+S552,male,group B,bachelor's degree,free/reduced,completed
+S553,female,group B,associate's degree,standard,none
+S554,male,group D,some college,free/reduced,none
+S555,male,group E,associate's degree,standard,none
+S556,female,group C,some college,free/reduced,none
+S557,female,group C,associate's degree,standard,completed
+S558,male,group C,master's degree,free/reduced,none
+S559,female,group B,associate's degree,free/reduced,none
+S560,male,group D,some high school,standard,none
+S561,female,group D,some college,standard,completed
+S562,female,group C,some college,standard,none
+S563,male,group C,bachelor's degree,standard,completed
+S564,female,group D,some college,free/reduced,completed
+S565,male,group B,bachelor's degree,free/reduced,none
+S566,male,group B,associate's degree,standard,none
+S567,female,group E,bachelor's degree,free/reduced,completed
+S568,female,group D,master's degree,free/reduced,completed
+S569,male,group B,high school,free/reduced,none
+S570,male,group D,bachelor's degree,free/reduced,none
+S571,male,group B,some college,standard,completed
+S572,male,group A,bachelor's degree,standard,none
+S573,female,group C,some college,standard,none
+S574,female,group C,high school,free/reduced,completed
+S575,female,group E,high school,standard,none
+S576,male,group A,associate's degree,free/reduced,completed
+S577,male,group A,some college,standard,completed
+S578,female,group B,high school,standard,none
+S579,female,group B,some college,free/reduced,completed
+S580,female,group D,master's degree,standard,none
+S581,female,group D,some high school,standard,none
+S582,female,group E,some high school,standard,none
+S583,female,group D,bachelor's degree,free/reduced,none
+S584,female,group D,associate's degree,standard,completed
+S585,female,group D,some college,standard,none
+S586,female,group C,associate's degree,standard,none
+S587,female,group A,high school,standard,none
+S588,female,group C,bachelor's degree,free/reduced,none
+S589,female,group C,some college,standard,none
+S590,female,group A,some high school,standard,none
+S591,male,group C,some college,free/reduced,none
+S592,male,group A,some high school,standard,none
+S593,male,group E,bachelor's degree,standard,none
+S594,female,group E,high school,standard,none
+S595,female,group C,bachelor's degree,standard,completed
+S596,female,group C,bachelor's degree,standard,completed
+S597,male,group B,high school,free/reduced,none
+S598,male,group A,some high school,standard,none
+S599,female,group D,high school,standard,none
+S600,female,group D,some high school,standard,none
+S601,female,group D,master's degree,standard,none
+S602,female,group C,high school,standard,none
+S603,female,group E,some college,standard,none
+S604,male,group D,high school,free/reduced,none
+S605,male,group D,master's degree,free/reduced,completed
+S606,male,group C,some high school,standard,none
+S607,female,group C,associate's degree,standard,none
+S608,female,group C,master's degree,free/reduced,none
+S609,female,group E,some college,standard,none
+S610,female,group B,associate's degree,standard,none
+S611,male,group D,some college,free/reduced,completed
+S612,female,group C,some college,standard,none
+S613,male,group C,bachelor's degree,standard,completed
+S614,female,group C,associate's degree,standard,none
+S615,female,group A,associate's degree,standard,none
+S616,female,group C,high school,standard,none
+S617,female,group E,bachelor's degree,standard,none
+S618,male,group D,bachelor's degree,standard,none
+S619,male,group D,master's degree,standard,none
+S620,male,group C,associate's degree,free/reduced,completed
+S621,female,group C,high school,free/reduced,none
+S622,male,group B,bachelor's degree,free/reduced,none
+S623,male,group C,high school,free/reduced,completed
+S624,male,group A,some college,standard,completed
+S625,female,group E,bachelor's degree,free/reduced,none
+S626,male,group D,some college,standard,completed
+S627,male,group B,associate's degree,free/reduced,completed
+S628,male,group D,associate's degree,standard,none
+S629,male,group D,some college,free/reduced,none
+S630,female,group C,some high school,standard,completed
+S631,male,group D,some college,standard,none
+S632,male,group B,high school,standard,none
+S633,female,group B,bachelor's degree,standard,completed
+S634,female,group C,high school,standard,none
+S635,male,group D,some high school,standard,none
+S636,male,group A,high school,standard,none
+S637,female,group B,high school,free/reduced,completed
+S638,female,group D,some high school,standard,completed
+S639,male,group E,some college,standard,none
+S640,female,group D,associate's degree,standard,none
+S641,male,group D,high school,standard,none
+S642,female,group D,associate's degree,free/reduced,completed
+S643,female,group B,some high school,free/reduced,none
+S644,female,group E,high school,standard,completed
+S645,male,group B,high school,standard,none
+S646,female,group B,bachelor's degree,standard,completed
+S647,female,group D,associate's degree,standard,none
+S648,female,group E,high school,free/reduced,none
+S649,female,group B,high school,standard,none
+S650,female,group D,some college,standard,completed
+S651,male,group C,some high school,free/reduced,completed
+S652,female,group A,high school,standard,completed
+S653,female,group D,some college,standard,completed
+S654,female,group A,associate's degree,standard,completed
+S655,female,group B,some high school,standard,none
+S656,female,group B,some college,standard,none
+S657,male,group C,associate's degree,free/reduced,none
+S658,male,group D,some high school,standard,none
+S659,female,group D,associate's degree,free/reduced,none
+S660,male,group D,associate's degree,standard,none
+S661,male,group C,some college,free/reduced,none
+S662,male,group C,some high school,standard,none
+S663,female,group D,some college,free/reduced,none
+S664,female,group C,high school,standard,none
+S665,male,group D,associate's degree,standard,none
+S666,female,group C,some high school,free/reduced,completed
+S667,female,group C,some college,free/reduced,completed
+S668,female,group B,bachelor's degree,free/reduced,none
+S669,male,group C,some college,standard,none
+S670,male,group D,associate's degree,standard,completed
+S671,female,group C,high school,free/reduced,none
+S672,male,group D,associate's degree,free/reduced,none
+S673,female,group C,some college,standard,none
+S674,female,group C,associate's degree,standard,completed
+S675,female,group D,high school,standard,completed
+S676,female,group B,some college,standard,completed
+S677,female,group E,some college,standard,completed
+S678,female,group C,some high school,standard,completed
+S679,male,group D,associate's degree,free/reduced,none
+S680,male,group D,some college,free/reduced,none
+S681,female,group D,high school,standard,none
+S682,male,group B,high school,standard,none
+S683,male,group B,high school,standard,none
+S684,female,group C,some high school,free/reduced,completed
+S685,male,group B,some college,standard,completed
+S686,female,group E,master's degree,standard,completed
+S687,male,group E,some college,standard,completed
+S688,male,group D,associate's degree,free/reduced,none
+S689,male,group A,high school,free/reduced,none
+S690,male,group E,some college,free/reduced,none
+S691,female,group C,associate's degree,standard,none
+S692,female,group E,associate's degree,free/reduced,none
+S693,female,group C,bachelor's degree,free/reduced,completed
+S694,female,group D,associate's degree,standard,none
+S695,female,group C,some high school,standard,none
+S696,female,group D,some college,free/reduced,none
+S697,female,group C,associate's degree,standard,completed
+S698,female,group A,bachelor's degree,standard,none
+S699,female,group D,associate's degree,standard,completed
+S700,male,group C,high school,free/reduced,none
+S701,female,group E,bachelor's degree,standard,completed
+S702,female,group B,some high school,standard,none
+S703,male,group A,bachelor's degree,standard,completed
+S704,female,group D,some college,standard,none
+S705,female,group B,some high school,free/reduced,completed
+S706,male,group A,bachelor's degree,free/reduced,none
+S707,male,group D,high school,standard,none
+S708,male,group C,some college,standard,none
+S709,male,group D,high school,standard,none
+S710,female,group D,associate's degree,free/reduced,completed
+S711,male,group C,some college,standard,completed
+S712,female,group E,some high school,standard,completed
+S713,female,group D,some college,standard,none
+S714,male,group D,master's degree,standard,none
+S715,female,group B,some high school,standard,completed
+S716,female,group B,associate's degree,free/reduced,completed
+S717,male,group C,associate's degree,standard,completed
+S718,female,group C,associate's degree,standard,completed
+S719,female,group C,high school,standard,none
+S720,male,group E,associate's degree,free/reduced,completed
+S721,female,group C,some college,free/reduced,none
+S722,male,group D,some high school,free/reduced,completed
+S723,female,group B,some high school,free/reduced,completed
+S724,male,group C,high school,standard,none
+S725,male,group B,some college,standard,none
+S726,male,group E,some college,standard,completed
+S727,female,group E,associate's degree,standard,completed
+S728,male,group E,some high school,standard,completed
+S729,female,group D,high school,free/reduced,none
+S730,male,group C,some college,standard,none
+S731,female,group B,associate's degree,free/reduced,completed
+S732,male,group A,some high school,free/reduced,none
+S733,female,group C,some college,standard,completed
+S734,male,group D,some high school,standard,none
+S735,female,group E,some college,free/reduced,none
+S736,male,group C,master's degree,standard,none
+S737,male,group C,associate's degree,standard,none
+S738,female,group B,some college,free/reduced,completed
+S739,male,group D,associate's degree,standard,none
+S740,male,group C,high school,free/reduced,none
+S741,male,group D,bachelor's degree,standard,none
+S742,female,group A,associate's degree,free/reduced,none
+S743,female,group C,high school,standard,none
+S744,female,group C,associate's degree,standard,completed
+S745,male,group B,some college,free/reduced,none
+S746,male,group D,associate's degree,standard,none
+S747,male,group D,high school,standard,none
+S748,male,group C,some college,standard,none
+S749,female,group C,bachelor's degree,free/reduced,none
+S750,male,group B,some college,standard,completed
+S751,male,group D,some high school,standard,completed
+S752,male,group E,some college,standard,none
+S753,male,group C,master's degree,free/reduced,completed
+S754,female,group C,some high school,standard,completed
+S755,male,group C,associate's degree,free/reduced,none
+S756,female,group E,associate's degree,standard,none
+S757,male,group D,some college,standard,none
+S758,male,group E,bachelor's degree,free/reduced,completed
+S759,female,group D,some college,free/reduced,completed
+S760,male,group B,some college,standard,completed
+S761,female,group C,high school,free/reduced,none
+S762,female,group D,some high school,standard,none
+S763,male,group D,some high school,standard,completed
+S764,female,group B,high school,standard,none
+S765,male,group D,some college,standard,none
+S766,female,group B,high school,standard,none
+S767,female,group C,high school,standard,completed
+S768,male,group B,high school,standard,completed
+S769,female,group D,some high school,standard,none
+S770,male,group A,some college,free/reduced,none
+S771,male,group B,high school,standard,none
+S772,male,group D,bachelor's degree,standard,none
+S773,female,group B,some high school,free/reduced,completed
+S774,female,group C,bachelor's degree,free/reduced,none
+S775,male,group B,some college,standard,none
+S776,female,group B,some high school,free/reduced,none
+S777,female,group B,high school,standard,none
+S778,female,group C,some college,free/reduced,none
+S779,female,group A,some college,standard,completed
+S780,male,group E,associate's degree,standard,completed
+S781,female,group D,associate's degree,free/reduced,none
+S782,female,group B,master's degree,standard,none
+S783,female,group B,high school,free/reduced,completed
+S784,female,group C,associate's degree,standard,completed
+S785,male,group C,bachelor's degree,standard,completed
+S786,female,group B,some high school,standard,completed
+S787,female,group E,some high school,free/reduced,none
+S788,female,group B,some college,standard,none
+S789,male,group C,associate's degree,free/reduced,none
+S790,female,group C,master's degree,free/reduced,none
+S791,female,group B,high school,standard,none
+S792,female,group D,some college,free/reduced,none
+S793,male,group D,high school,free/reduced,none
+S794,male,group E,some high school,standard,completed
+S795,female,group B,high school,standard,none
+S796,female,group E,associate's degree,free/reduced,completed
+S797,male,group D,high school,standard,none
+S798,female,group E,associate's degree,free/reduced,none
+S799,male,group E,some college,standard,none
+S800,female,group C,associate's degree,standard,none
+S801,male,group C,some high school,standard,completed
+S802,male,group C,some high school,standard,completed
+S803,female,group E,associate's degree,standard,none
+S804,female,group B,some college,standard,none
+S805,female,group C,some college,standard,none
+S806,male,group A,some college,free/reduced,none
+S807,female,group D,some college,free/reduced,none
+S808,female,group E,high school,free/reduced,none
+S809,male,group C,high school,standard,none
+S810,male,group B,bachelor's degree,standard,none
+S811,male,group A,some high school,standard,none
+S812,male,group A,high school,free/reduced,none
+S813,female,group C,master's degree,standard,completed
+S814,male,group E,some high school,standard,completed
+S815,female,group C,high school,standard,none
+S816,male,group B,some high school,standard,completed
+S817,female,group A,bachelor's degree,standard,none
+S818,male,group D,bachelor's degree,free/reduced,completed
+S819,female,group B,high school,free/reduced,none
+S820,female,group C,some high school,standard,none
+S821,female,group A,some high school,standard,completed
+S822,female,group D,bachelor's degree,free/reduced,none
+S823,male,group E,some college,free/reduced,completed
+S824,female,group B,high school,free/reduced,none
+S825,female,group C,some high school,free/reduced,none
+S826,male,group C,high school,standard,none
+S827,female,group C,associate's degree,free/reduced,completed
+S828,female,group C,some high school,standard,none
+S829,female,group D,some high school,free/reduced,completed
+S830,male,group B,some high school,standard,none
+S831,female,group A,some college,free/reduced,none
+S832,female,group C,bachelor's degree,free/reduced,completed
+S833,male,group A,bachelor's degree,standard,none
+S834,female,group B,high school,standard,completed
+S835,male,group B,some college,standard,none
+S836,female,group C,high school,standard,completed
+S837,male,group E,high school,standard,none
+S838,female,group A,high school,standard,completed
+S839,male,group B,associate's degree,free/reduced,completed
+S840,female,group C,associate's degree,standard,none
+S841,female,group D,high school,free/reduced,none
+S842,male,group C,some high school,standard,none
+S843,female,group B,high school,free/reduced,completed
+S844,male,group B,some college,free/reduced,completed
+S845,female,group D,some high school,free/reduced,completed
+S846,male,group E,master's degree,standard,none
+S847,male,group C,master's degree,standard,completed
+S848,male,group D,high school,standard,none
+S849,female,group C,high school,standard,none
+S850,male,group D,associate's degree,standard,none
+S851,male,group C,master's degree,standard,none
+S852,female,group A,high school,standard,none
+S853,female,group E,some college,standard,none
+S854,male,group E,some high school,standard,none
+S855,male,group C,some high school,standard,none
+S856,female,group B,bachelor's degree,standard,none
+S857,male,group B,some college,free/reduced,none
+S858,female,group C,bachelor's degree,standard,none
+S859,male,group B,high school,standard,completed
+S860,male,group C,associate's degree,free/reduced,none
+S861,female,group C,associate's degree,standard,none
+S862,female,group E,master's degree,free/reduced,none
+S863,male,group D,bachelor's degree,free/reduced,completed
+S864,female,group C,some college,standard,completed
+S865,male,group C,associate's degree,standard,none
+S866,male,group D,some college,standard,completed
+S867,male,group C,high school,free/reduced,none
+S868,male,group B,associate's degree,standard,none
+S869,male,group E,associate's degree,free/reduced,completed
+S870,male,group C,associate's degree,free/reduced,none
+S871,male,group B,high school,standard,none
+S872,female,group C,some college,standard,completed
+S873,male,group B,associate's degree,standard,completed
+S874,male,group E,associate's degree,free/reduced,none
+S875,female,group C,bachelor's degree,free/reduced,none
+S876,male,group C,some college,free/reduced,none
+S877,male,group D,some college,standard,none
+S878,male,group C,some high school,standard,none
+S879,female,group D,some high school,standard,none
+S880,female,group D,associate's degree,standard,none
+S881,male,group C,bachelor's degree,standard,completed
+S882,female,group E,bachelor's degree,standard,completed
+S883,female,group B,high school,free/reduced,none
+S884,male,group D,bachelor's degree,free/reduced,none
+S885,female,group E,associate's degree,standard,none
+S886,female,group C,associate's degree,standard,completed
+S887,female,group E,associate's degree,standard,completed
+S888,male,group C,high school,free/reduced,none
+S889,female,group D,some college,free/reduced,none
+S890,male,group D,high school,free/reduced,none
+S891,female,group E,some college,standard,completed
+S892,female,group E,associate's degree,standard,none
+S893,female,group A,master's degree,free/reduced,none
+S894,male,group D,some high school,standard,completed
+S895,female,group E,associate's degree,standard,none
+S896,female,group E,some high school,free/reduced,none
+S897,male,group B,high school,free/reduced,none
+S898,female,group B,some high school,free/reduced,completed
+S899,male,group D,associate's degree,standard,completed
+S900,female,group D,some high school,standard,completed
+S901,male,group D,master's degree,standard,none
+S902,female,group C,master's degree,standard,none
+S903,female,group A,high school,free/reduced,completed
+S904,female,group D,bachelor's degree,free/reduced,completed
+S905,female,group D,some high school,free/reduced,none
+S906,male,group D,some college,standard,none
+S907,male,group B,high school,standard,none
+S908,female,group D,some college,standard,completed
+S909,female,group C,bachelor's degree,free/reduced,none
+S910,male,group E,bachelor's degree,standard,completed
+S911,male,group D,bachelor's degree,free/reduced,none
+S912,female,group A,some college,standard,none
+S913,female,group C,bachelor's degree,standard,completed
+S914,female,group C,bachelor's degree,free/reduced,completed
+S915,female,group B,associate's degree,free/reduced,none
+S916,female,group E,some college,standard,none
+S917,male,group E,bachelor's degree,standard,completed
+S918,female,group C,high school,standard,none
+S919,female,group C,associate's degree,standard,completed
+S920,male,group B,some college,standard,completed
+S921,male,group D,high school,free/reduced,none
+S922,female,group C,high school,free/reduced,none
+S923,male,group D,high school,standard,none
+S924,female,group B,associate's degree,free/reduced,none
+S925,male,group D,high school,free/reduced,none
+S926,male,group E,some high school,standard,completed
+S927,male,group E,associate's degree,free/reduced,none
+S928,female,group D,high school,free/reduced,completed
+S929,male,group E,associate's degree,free/reduced,completed
+S930,female,group C,some high school,free/reduced,none
+S931,male,group C,some college,free/reduced,completed
+S932,male,group D,some college,free/reduced,none
+S933,male,group D,associate's degree,free/reduced,completed
+S934,male,group C,bachelor's degree,free/reduced,completed
+S935,male,group C,associate's degree,standard,completed
+S936,male,group D,some college,free/reduced,none
+S937,male,group A,associate's degree,standard,none
+S938,female,group E,high school,free/reduced,none
+S939,male,group D,some college,standard,completed
+S940,male,group D,some high school,standard,completed
+S941,male,group C,master's degree,free/reduced,completed
+S942,female,group D,master's degree,standard,none
+S943,male,group C,high school,standard,none
+S944,male,group A,some high school,free/reduced,completed
+S945,female,group B,high school,standard,none
+S946,female,group C,associate's degree,standard,none
+S947,male,group B,high school,standard,none
+S948,female,group D,some college,free/reduced,none
+S949,male,group B,some high school,free/reduced,completed
+S950,female,group E,high school,free/reduced,completed
+S951,male,group E,high school,standard,none
+S952,female,group D,some college,standard,completed
+S953,female,group E,some high school,free/reduced,none
+S954,male,group C,high school,standard,completed
+S955,female,group C,some college,standard,none
+S956,male,group E,associate's degree,standard,none
+S957,male,group C,some college,standard,none
+S958,female,group D,master's degree,standard,none
+S959,female,group D,high school,standard,none
+S960,male,group C,high school,standard,none
+S961,female,group A,some college,standard,none
+S962,female,group D,some high school,free/reduced,none
+S963,female,group E,associate's degree,standard,none
+S964,female,group C,some high school,free/reduced,completed
+S965,male,group D,some college,standard,none
+S966,female,group D,some college,standard,none
+S967,male,group A,some high school,standard,completed
+S968,male,group C,some college,standard,none
+S969,female,group E,associate's degree,standard,none
+S970,female,group B,bachelor's degree,standard,none
+S971,female,group D,bachelor's degree,standard,none
+S972,male,group C,some high school,standard,completed
+S973,female,group A,high school,free/reduced,completed
+S974,female,group D,some college,free/reduced,none
+S975,female,group A,some college,standard,none
+S976,female,group C,some college,standard,completed
+S977,male,group B,some college,free/reduced,completed
+S978,male,group C,associate's degree,standard,none
+S979,male,group D,high school,standard,completed
+S980,female,group C,associate's degree,standard,none
+S981,female,group B,high school,free/reduced,none
+S982,male,group D,some high school,standard,none
+S983,male,group B,some high school,standard,completed
+S984,female,group A,some college,standard,completed
+S985,female,group C,some high school,standard,none
+S986,male,group A,high school,standard,none
+S987,female,group C,associate's degree,standard,none
+S988,male,group E,some high school,standard,completed
+S989,female,group A,some high school,free/reduced,none
+S990,female,group D,some college,free/reduced,completed
+S991,male,group E,high school,free/reduced,completed
+S992,female,group B,some high school,standard,completed
+S993,female,group D,associate's degree,free/reduced,none
+S994,female,group D,bachelor's degree,free/reduced,none
+S995,male,group A,high school,standard,none
+S996,female,group E,master's degree,standard,completed
+S997,male,group C,high school,free/reduced,none
+S998,female,group C,high school,free/reduced,completed
+S999,female,group D,some college,standard,completed
+S1000,female,group D,some college,free/reduced,none
